@@ -21,8 +21,8 @@ FEATURES = list(FEATURE_NAMES)
 PARAMS = {
     "objective": "regression_l1",  # minimizes absolute error, the score we report
     "learning_rate": 0.05,
-    "num_leaves": 31,
-    "min_data_in_leaf": 100,
+    "num_leaves": 127,
+    "min_data_in_leaf": 500,
     "seed": 42,
     "deterministic": True,  # the same data gives the same model
     "verbosity": -1,
