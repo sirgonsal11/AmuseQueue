@@ -1,0 +1,1 @@
+"""Fetch past wait times."""

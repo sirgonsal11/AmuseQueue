@@ -1,0 +1,8 @@
+themeparks==5.0.0
+requests==2.34.2
+boto3==1.45.9
+pandas==3.1.2
+pyarrow==27.0.0
+lightgbm==4.7.0
+fastapi==0.170.1
+uvicorn==0.58.0
