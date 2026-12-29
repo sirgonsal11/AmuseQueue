@@ -1,1 +1,27 @@
-# Written in steps 8 and 18.
+services:
+  collector:
+    build:
+      context: .
+      dockerfile: Dockerfile.collector
+    image: amusequeue-collector
+    platform: linux/amd64
+    env_file: .env
+    environment:
+      DATA_DIR: /data  # overrides the Windows value in .env
+    volumes:
+      - ./data:/data
+    ports:
+      - "127.0.0.1:9000:8080"  # reachable from this computer only
+    restart: unless-stopped
+
+  scheduler:
+    image: amusequeue-collector  # reused: it already has Python
+    pull_policy: never
+    platform: linux/amd64
+    entrypoint: ["python3", "-u", "/scheduler.py"]
+    command: []
+    volumes:
+      - ./scripts/scheduler.py:/scheduler.py:ro
+    depends_on:
+      - collector
+    restart: unless-stopped

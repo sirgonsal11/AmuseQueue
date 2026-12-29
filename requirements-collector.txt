@@ -1,0 +1,4 @@
+# Only what the collector needs. Keep versions the same as requirements.txt.
+requests==2.34.2
+boto3==1.45.9
+tzdata==2026.6
