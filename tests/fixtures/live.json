@@ -1,0 +1,4892 @@
+{
+ "id": "7340550b-c14d-4def-80bb-acdb51d49a66",
+ "name": "Disneyland Park",
+ "entityType": "PARK",
+ "timezone": "America/Los_Angeles",
+ "liveData": [
+  {
+   "id": "057872ed-3f27-496f-80e2-edd3639ba084",
+   "name": "River Belle Terrace",
+   "entityType": "RESTAURANT",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "354450;entityType=restaurant",
+   "status": "OPERATING",
+   "diningAvailability": [
+    {
+     "waitTime": 15,
+     "partySize": 1
+    },
+    {
+     "waitTime": 15,
+     "partySize": 2
+    },
+    {
+     "waitTime": 15,
+     "partySize": 3
+    },
+    {
+     "waitTime": 15,
+     "partySize": 4
+    },
+    {
+     "waitTime": 55,
+     "partySize": 6
+    },
+    {
+     "waitTime": 55,
+     "partySize": 7
+    },
+    {
+     "waitTime": 45,
+     "partySize": 8
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:32:45.769Z"
+  },
+  {
+   "id": "05b17c11-fd4c-4b85-ab45-3e269dc56559",
+   "name": "Walt Disney - A Magical Life",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412413688;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T14:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T22:01:20.821Z"
+  },
+  {
+   "id": "07952343-3498-404b-8337-734de9a185c1",
+   "name": "Pirate's Lair on Tom Sawyer Island",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353403;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "CLOSED",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T16:15:00-08:00",
+     "startTime": "2026-12-28T09:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:15:17.478Z"
+  },
+  {
+   "id": "0d4e2297-5a79-43b4-b705-1d0bff828c6d",
+   "name": "Disneyland Railroad - Tomorrowland",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353319;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 15
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T22:55:19.736Z"
+  },
+  {
+   "id": "0de1413a-73ee-46cf-af2e-c491cc7c7d3b",
+   "name": "Big Thunder Mountain Railroad",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353295;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 80
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:29:18.832Z"
+  },
+  {
+   "id": "106c1e5a-a5e7-42d7-96ab-bc100d8faf71",
+   "name": "Walt Disney's Enchanted Tiki Room",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353325;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T21:51:13.795Z"
+  },
+  {
+   "id": "1b23667a-d8fb-436d-8952-c3e3f2e56d13",
+   "name": "Great Moments with Mr. Lincoln",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353461;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "CLOSED",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T13:30:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T21:30:20.417Z"
+  },
+  {
+   "id": "1b83fda8-d60e-48e4-9a3d-90ddcbcd1001",
+   "name": "Jungle Cruise",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353363;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 35
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T23:18:19.241Z"
+  },
+  {
+   "id": "1da85181-bf0f-4ccc-b98e-243142f7347b",
+   "name": "Autopia",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353293;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 25
+    },
+    "RETURN_TIME": {
+     "state": "AVAILABLE",
+     "returnEnd": "2026-12-29T00:10:00-08:00",
+     "returnStart": "2026-12-28T23:10:00-08:00"
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:29:19.217Z"
+  },
+  {
+   "id": "228b9736-f889-469f-92f7-0e89bf150d5c",
+   "name": "Disneyland Band at Castle Promenade",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "411713851;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T11:20:00-08:00",
+     "startTime": "2026-12-28T11:20:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T14:25:00-08:00",
+     "startTime": "2026-12-28T14:25:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.767Z"
+  },
+  {
+   "id": "2aedc657-1ee2-4545-a1ce-14753f28cc66",
+   "name": "Indiana Jones\u2122 Adventure",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353355;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 65
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 55,
+     "percentage": 45
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:29:18.854Z"
+  },
+  {
+   "id": "3220fd76-38e4-49a4-afa3-4842c07203fa",
+   "name": "Jambalaya Jazz",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "401501;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T11:00:00-08:00",
+     "startTime": "2026-12-28T11:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T12:00:00-08:00",
+     "startTime": "2026-12-28T12:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T13:00:00-08:00",
+     "startTime": "2026-12-28T13:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T14:00:00-08:00",
+     "startTime": "2026-12-28T14:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T15:05:00-08:00",
+     "startTime": "2026-12-28T15:05:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T16:00:00-08:00",
+     "startTime": "2026-12-28T16:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T17:00:00-08:00",
+     "startTime": "2026-12-28T17:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.729Z"
+  },
+  {
+   "id": "33cbbd09-6d93-40d7-b758-9d7b7d3fd2eb",
+   "name": "Meet Disney Princesses at Royal Hall",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "18738682;entityType=Entertainment",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 30
+    }
+   },
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T17:00:00-08:00",
+     "startTime": "2026-12-28T10:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T23:18:19.331Z"
+  },
+  {
+   "id": "34b1d70f-11c4-42df-935e-d5582c9f1a8e",
+   "name": "Star Wars: Rise of the Resistance",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "19193461;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 85
+    },
+    "PAID_RETURN_TIME": {
+     "price": {
+      "amount": 3600,
+      "currency": "USD",
+      "formatted": "$36.00"
+     },
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 55,
+     "percentage": 47
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 55,
+     "percentage": 47
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 55,
+     "percentage": 47
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 43
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 43
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 55,
+     "percentage": 47
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 43
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 43
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 43
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 43
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 43
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 43
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 34
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 38
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T22:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:24:38.583Z"
+  },
+  {
+   "id": "34f7bd8a-ec8e-41ac-9d63-d94ffc54f1ef",
+   "name": "Tapestry of Happiness",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412343720;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T18:45:00-08:00",
+     "startTime": "2026-12-28T18:45:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T21:00:00-08:00",
+     "startTime": "2026-12-28T21:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T22:30:00-08:00",
+     "startTime": "2026-12-28T22:30:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T23:30:00-08:00",
+     "startTime": "2026-12-28T23:30:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.865Z"
+  },
+  {
+   "id": "3638ac09-9fce-4a43-8c79-8ebbe17afce2",
+   "name": "\"it's a small world\" Holiday",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "18237232;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 65
+    },
+    "RETURN_TIME": {
+     "state": "AVAILABLE",
+     "returnEnd": "2026-12-29T00:15:00-08:00",
+     "returnStart": "2026-12-28T23:15:00-08:00"
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:24:14.233Z"
+  },
+  {
+   "id": "3665b38e-3e56-4c84-ad20-3e39672079a1",
+   "name": "Cafe Orleans",
+   "entityType": "RESTAURANT",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "354117;entityType=restaurant",
+   "status": "OPERATING",
+   "diningAvailability": [
+    {
+     "waitTime": 15,
+     "partySize": 1
+    },
+    {
+     "waitTime": 15,
+     "partySize": 2
+    },
+    {
+     "waitTime": 15,
+     "partySize": 3
+    },
+    {
+     "waitTime": 15,
+     "partySize": 4
+    }
+   ],
+   "lastUpdated": "2026-12-28T23:59:54.296Z"
+  },
+  {
+   "id": "37858b2a-9c11-4ac6-9f8d-db7fa9088703",
+   "name": "The Disney Gallery",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "17734741;entityType=Attraction",
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:00:00.488Z"
+  },
+  {
+   "id": "4119dd28-6da8-46a0-9246-bea86e07ac61",
+   "name": "Pearly Band near \"it's a small world\"",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "401530;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T11:50:00-08:00",
+     "startTime": "2026-12-28T11:50:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T12:55:00-08:00",
+     "startTime": "2026-12-28T12:55:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.749Z"
+  },
+  {
+   "id": "4784fd0f-9ba3-4a5d-a4b9-ed33b93c4489",
+   "name": "Blue Bayou Restaurant",
+   "entityType": "RESTAURANT",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "354099;entityType=restaurant",
+   "status": "OPERATING",
+   "lastUpdated": "2026-12-28T04:40:04.207Z"
+  },
+  {
+   "id": "4f0053e7-b8db-4833-b02f-35e1c91b4523",
+   "name": "Snow White's Enchanted Wish",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353429;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 25
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:30:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:29:18.867Z"
+  },
+  {
+   "id": "50cb2431-01ee-437d-9821-be1a9136cf07",
+   "name": "\"it's a small world\" Holiday Clock Parade and Projection Show",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412534236;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T18:30:00-08:00",
+     "startTime": "2026-12-28T18:30:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T19:00:00-08:00",
+     "startTime": "2026-12-28T19:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T20:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T22:00:00-08:00",
+     "startTime": "2026-12-28T22:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T23:00:00-08:00",
+     "startTime": "2026-12-28T23:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T23:45:00-08:00",
+     "startTime": "2026-12-28T23:45:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.888Z"
+  },
+  {
+   "id": "526ada11-4688-442b-96d4-4077eac4f988",
+   "name": "Pixar Short Film Spotlight",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412643052;entityType=Attraction",
+   "status": "CLOSED",
+   "operatingHours": [],
+   "lastUpdated": "2026-11-01T15:53:00.702Z"
+  },
+  {
+   "id": "52a8ef64-d54c-4974-883f-027c3026e3f1",
+   "name": "The Many Adventures of Winnie the Pooh",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353449;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 25
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:28:16.781Z"
+  },
+  {
+   "id": "56d0bd6d-5106-4420-8f60-0005475c04c3",
+   "name": "Disneyland Monorail",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353313;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 5
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T21:09:18.781Z"
+  },
+  {
+   "id": "59647168-d239-4161-8b24-92eb128e96fb",
+   "name": "Chip 'n' Dale's GADGETcoaster",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353337;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 40
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:10:17.047Z"
+  },
+  {
+   "id": "5a107a57-9174-4f3f-9be7-625a5d5bb899",
+   "name": "Mickey's House and Meet Mickey Mouse",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "401526;entityType=Entertainment",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 45
+    }
+   },
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T19:30:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:03:20.360Z"
+  },
+  {
+   "id": "5bd95ae8-181d-449c-8f04-a621e2448961",
+   "name": "Davy Crockett's Explorer Canoes",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353311;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "CLOSED",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T16:00:00-08:00",
+     "startTime": "2026-12-28T10:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:00:18.173Z"
+  },
+  {
+   "id": "640525ab-75db-4f3c-b917-27ecb7b5ef97",
+   "name": "Jambalaya Jazz Band on the Mark Twain Riverboat",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "411992760;entityType=Entertainment",
+   "status": "CLOSED",
+   "showtimes": [],
+   "lastUpdated": "2024-12-29T15:32:21.740Z"
+  },
+  {
+   "id": "64d44aaa-6857-4693-b24b-bcff6c6dcfa1",
+   "name": "Finding Nemo Submarine Voyage",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353327;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 45
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:27:18.672Z"
+  },
+  {
+   "id": "66043687-d166-409d-a895-4f6a8e225939",
+   "name": "Wintertime Enchantment at Sleeping Beauty's Winter Castle",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "15756384;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T19:30:00-08:00",
+     "startTime": "2026-12-28T19:30:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T20:30:00-08:00",
+     "startTime": "2026-12-28T20:30:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.467Z"
+  },
+  {
+   "id": "6a672487-2718-473e-869c-d1a36f54e28c",
+   "name": "Disneyland Railroad - Mickey's Toontown",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "3586940;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 15
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T21:19:21.271Z"
+  },
+  {
+   "id": "6ac8a892-675d-4365-8d7a-2a3d7e0cd4ff",
+   "name": "Main Street, U.S.A. Holiday Tree Lighting",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "411801464;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T17:00:00-08:00",
+     "startTime": "2026-12-28T17:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.785Z"
+  },
+  {
+   "id": "6b92f6ae-c794-484b-8621-92f8e05c28e3",
+   "name": "The Dickens Yuletide Band at Main Street",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "15756426;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T13:30:00-08:00",
+     "startTime": "2026-12-28T13:30:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T14:40:00-08:00",
+     "startTime": "2026-12-28T14:40:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T18:10:00-08:00",
+     "startTime": "2026-12-28T18:10:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T19:05:00-08:00",
+     "startTime": "2026-12-28T19:05:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T20:05:00-08:00",
+     "startTime": "2026-12-28T20:05:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.474Z"
+  },
+  {
+   "id": "6c225598-91c9-44a3-95e2-7c423475db61",
+   "name": "Astro Orbitor",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353291;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 45
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:08:18.671Z"
+  },
+  {
+   "id": "6c30d5b0-8c0a-406f-9258-0b6c55d4a5e4",
+   "name": "Mark Twain Riverboat",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353375;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T17:40:00-08:00",
+     "startTime": "2026-12-28T09:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T17:01:19.116Z"
+  },
+  {
+   "id": "6ce9cdd1-0a43-459e-83cd-f4cace9cfa7b",
+   "name": "Roger Rabbit's Car Toon Spin",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353421;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 50
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:09:38.324Z"
+  },
+  {
+   "id": "6e2af074-3a67-4f38-9bcf-2f5a572c87df",
+   "name": "Opera House - Walt Disney - A Magical Life",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412420542;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:01:21.086Z"
+  },
+  {
+   "id": "72340a8a-b6d2-474f-aca5-5ea7d2d52335",
+   "name": "Storytelling at Royal Theatre",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "17346575;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T10:45:00-08:00",
+     "startTime": "2026-12-28T10:45:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T11:55:00-08:00",
+     "startTime": "2026-12-28T11:55:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T13:10:00-08:00",
+     "startTime": "2026-12-28T13:10:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T14:45:00-08:00",
+     "startTime": "2026-12-28T14:45:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T15:55:00-08:00",
+     "startTime": "2026-12-28T15:55:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T17:05:00-08:00",
+     "startTime": "2026-12-28T17:05:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.523Z"
+  },
+  {
+   "id": "78568c55-6dcb-4893-a14e-ba7ed9bddaff",
+   "name": "Disneyland Band at \"it's a small world\" Promenade",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412054818;entityType=Entertainment",
+   "status": "CLOSED",
+   "showtimes": [],
+   "lastUpdated": "2026-06-03T11:34:22.655Z"
+  },
+  {
+   "id": "7f19e65c-6b39-493b-88b3-de3a6537150d",
+   "name": "Disneyland Railroad - New Orleans Square",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353317;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 15
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T22:54:17.723Z"
+  },
+  {
+   "id": "8160b905-b318-41be-84bf-869fb6a55b14",
+   "name": "The Bootstrappers",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "15751758;entityType=Entertainment",
+   "status": "CLOSED",
+   "showtimes": [],
+   "lastUpdated": "2026-12-27T08:00:42.754Z"
+  },
+  {
+   "id": "82aeb29b-504a-416f-b13f-f41fa5b766aa",
+   "name": "Pirates of the Caribbean",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353405;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 55
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:18:18.505Z"
+  },
+  {
+   "id": "835deb74-de54-4d7f-9dc4-dacab90fcb60",
+   "name": "Frontierland Shootin' Exposition",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353335;entityType=Attraction",
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:00:00.543Z"
+  },
+  {
+   "id": "88197808-3c56-4198-a5a4-6066541251cf",
+   "name": "Buzz Lightyear Astro Blasters",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353301;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 35
+    },
+    "RETURN_TIME": {
+     "state": "AVAILABLE",
+     "returnEnd": "2026-12-28T23:35:00-08:00",
+     "returnStart": "2026-12-28T22:35:00-08:00"
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:29:18.843Z"
+  },
+  {
+   "id": "8b12916b-a384-4305-838a-c4b07affbb14",
+   "name": "Main Street Piano Player",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "401517;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T10:45:00-08:00",
+     "startTime": "2026-12-28T10:45:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T11:40:00-08:00",
+     "startTime": "2026-12-28T11:40:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T12:40:00-08:00",
+     "startTime": "2026-12-28T12:40:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T13:35:00-08:00",
+     "startTime": "2026-12-28T13:35:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T14:45:00-08:00",
+     "startTime": "2026-12-28T14:45:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T15:50:00-08:00",
+     "startTime": "2026-12-28T15:50:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T16:55:00-08:00",
+     "startTime": "2026-12-28T16:55:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.738Z"
+  },
+  {
+   "id": "8c36ff0b-3a32-4d7b-9388-0516c19277db",
+   "name": "Fantasmic!",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "401483;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T21:00:00-08:00",
+     "startTime": "2026-12-28T21:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T22:30:00-08:00",
+     "startTime": "2026-12-28T22:30:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.709Z"
+  },
+  {
+   "id": "8c7b2829-3061-421b-98d1-a5bef01e78b0",
+   "name": "\"Magic Happens\" Parade",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "19444352;entityType=Entertainment",
+   "status": "CLOSED",
+   "showtimes": [],
+   "lastUpdated": "2026-12-02T02:18:30.660Z"
+  },
+  {
+   "id": "8deb6338-b65f-467c-9dd3-56ed8c02c355",
+   "name": "Plaza Inn",
+   "entityType": "RESTAURANT",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "354414;entityType=restaurant",
+   "status": "OPERATING",
+   "lastUpdated": "2026-06-03T11:34:22.831Z"
+  },
+  {
+   "id": "8e686e4c-f3db-4d9c-a185-2d54b1fa8899",
+   "name": "Casey Jr. Circus Train",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353305;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 10
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T23:55:17.823Z"
+  },
+  {
+   "id": "90d5a091-478c-4df1-adfe-c605b4005013",
+   "name": "Sleeping Beauty Castle Walkthrough",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353427;entityType=Attraction",
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T19:30:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:00:00.589Z"
+  },
+  {
+   "id": "90ee50d4-7cc9-4824-b29d-2aac801acc29",
+   "name": "Pinocchio's Daring Journey",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353401;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 10
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:30:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:19:21.939Z"
+  },
+  {
+   "id": "9167db1d-e5e7-46da-a07f-ae30a87bc4c4",
+   "name": "Space Mountain",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353435;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 85
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 60,
+     "percentage": 50
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:16:23.052Z"
+  },
+  {
+   "id": "9212c98b-3638-4f0b-bf42-2e2848330e1d",
+   "name": "Pearly Band at Castle Courtyard",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "411755028;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T09:15:00-08:00",
+     "startTime": "2026-12-28T09:15:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T10:05:00-08:00",
+     "startTime": "2026-12-28T10:05:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T11:00:00-08:00",
+     "startTime": "2026-12-28T11:00:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T13:40:00-08:00",
+     "startTime": "2026-12-28T13:40:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T14:45:00-08:00",
+     "startTime": "2026-12-28T14:45:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.777Z"
+  },
+  {
+   "id": "95a9cde3-ff1f-40a3-8276-2477ded688f8",
+   "name": "Bluey's Best Day Ever!",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412549121;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T12:20:00-08:00",
+     "startTime": "2026-12-28T12:20:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T13:40:00-08:00",
+     "startTime": "2026-12-28T13:40:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T15:40:00-08:00",
+     "startTime": "2026-12-28T15:40:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T16:35:00-08:00",
+     "startTime": "2026-12-28T16:35:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T19:02:05.244Z"
+  },
+  {
+   "id": "9a9c4a2c-5ddb-47df-adda-e9f6ccf7864b",
+   "name": "\"Believe...In Holiday Magic\" Fireworks Spectacular",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "424945;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T21:30:00-08:00",
+     "startTime": "2026-12-28T21:30:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.904Z"
+  },
+  {
+   "id": "9d401ad3-49b2-469f-ac73-93eb429428fb",
+   "name": "Mr. Toad's Wild Ride",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353389;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 25
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:30:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:27:18.680Z"
+  },
+  {
+   "id": "a07f3110-013e-43bb-a182-e66bb8b5e28d",
+   "name": "Alice in Wonderland",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "367495;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 25
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:15:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:12:18.973Z"
+  },
+  {
+   "id": "a6760f7b-3489-47df-9547-d70dd2d8cb76",
+   "name": "Disneyland Band at Main Street, U.S.A.",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "401473;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T10:30:00-08:00",
+     "startTime": "2026-12-28T10:30:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T12:20:00-08:00",
+     "startTime": "2026-12-28T12:20:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T15:10:00-08:00",
+     "startTime": "2026-12-28T15:10:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T16:15:00-08:00",
+     "startTime": "2026-12-28T16:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.698Z"
+  },
+  {
+   "id": "a9076acd-7630-4bad-a8da-e6bd689ddcac",
+   "name": "Tiana's Bayou Adventure",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412062678;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 40
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    },
+    "SINGLE_RIDER": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 60,
+     "percentage": 50
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 60,
+     "percentage": 50
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 60,
+     "percentage": 50
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 60,
+     "percentage": 50
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:29:19.242Z"
+  },
+  {
+   "id": "b0eca3d3-a519-47f9-a5a7-9911126da2df",
+   "name": "Goofy's How-to-Play Yard",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353343;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:01:20.804Z"
+  },
+  {
+   "id": "b2c2549c-e9da-4fdd-98ea-1dcff596fed7",
+   "name": "Millennium Falcon: Smugglers Run",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "19193459;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 50
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    },
+    "SINGLE_RIDER": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:23:19.080Z"
+  },
+  {
+   "id": "bcfd1e17-3eab-4203-b597-6257a257d427",
+   "name": "Main Street Vehicles",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "393385;entityType=Attraction",
+   "status": "CLOSED",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T15:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T23:00:00.346Z"
+  },
+  {
+   "id": "c02fb82d-0860-4e95-8c61-899fa594d20e",
+   "name": "Minnie's House",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353383;entityType=Attraction",
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T19:00:00-08:00",
+     "startTime": "2026-12-28T09:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T17:00:00.491Z"
+  },
+  {
+   "id": "c1153264-84dd-4ef2-a249-29cc5eddc7eb",
+   "name": "\"it's a small world\" Holiday Lighting",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "18847498;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T17:00:00-08:00",
+     "startTime": "2026-12-28T17:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.621Z"
+  },
+  {
+   "id": "c23af6ba-8515-406a-8a48-d0818ba0bfc9",
+   "name": "Peter Pan's Flight",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353399;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 35
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:15:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:31:18.237Z"
+  },
+  {
+   "id": "c7ce633e-1f6b-4699-98c9-6772bb196b16",
+   "name": "Carnation Caf\u00e9",
+   "entityType": "RESTAURANT",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "354129;entityType=restaurant",
+   "status": "OPERATING",
+   "diningAvailability": [
+    {
+     "waitTime": 15,
+     "partySize": 1
+    },
+    {
+     "waitTime": 15,
+     "partySize": 2
+    },
+    {
+     "waitTime": 60,
+     "partySize": 3
+    },
+    {
+     "waitTime": 60,
+     "partySize": 4
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:31:46.035Z"
+  },
+  {
+   "id": "c9e39189-7e99-4e0a-97e0-4a0d5654d257",
+   "name": "Sailing Ship Columbia",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353425;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "CLOSED",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T15:30:00-08:00",
+     "startTime": "2026-12-28T11:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T23:30:25.238Z"
+  },
+  {
+   "id": "ca32ef8a-ae0d-4c24-bf4f-e59192122e01",
+   "name": "Donald's Duck Pond",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353321;entityType=Attraction",
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:00:00.528Z"
+  },
+  {
+   "id": "cb84b53c-dbb5-483d-a717-00d9259c6484",
+   "name": "Disneyland Band at Frontierland",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "18154861;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T13:15:00-08:00",
+     "startTime": "2026-12-28T13:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.561Z"
+  },
+  {
+   "id": "cb929138-d77a-4dd2-983c-f651bbd1bd92",
+   "name": "Storybook Land Canal Boats",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353443;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 25
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:16:23.062Z"
+  },
+  {
+   "id": "cc718d11-fa15-44ee-87d0-ded989ad61bc",
+   "name": "Star Tours - The Adventures Continue",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353439;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 20
+    },
+    "RETURN_TIME": {
+     "state": "AVAILABLE",
+     "returnEnd": "2026-12-28T22:35:00-08:00",
+     "returnStart": "2026-12-28T21:35:00-08:00"
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:30:24.537Z"
+  },
+  {
+   "id": "cc980e8e-192f-48b6-848c-27784084e54b",
+   "name": "Dumbo the Flying Elephant",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353323;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 30
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:11:20.872Z"
+  },
+  {
+   "id": "cd670bff-81d1-4f34-8676-7bafdf49220a",
+   "name": "Mickey & Minnie's Runaway Railway",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "411821333;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 95
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:15:17.488Z"
+  },
+  {
+   "id": "d252b408-1411-4822-a070-bee8a0ee6480",
+   "name": "Disneyland Railroad Main Street, U.S.A. Station",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412877000;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 5
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:20:24.006Z"
+  },
+  {
+   "id": "ddcbbb3a-129b-41f9-9f69-50c99dfa5eb3",
+   "name": "A Christmas Fantasy Parade",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "3908469;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T15:15:00-08:00",
+     "startTime": "2026-12-28T15:15:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T17:30:00-08:00",
+     "startTime": "2026-12-28T17:30:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.669Z"
+  },
+  {
+   "id": "e0cfed11-96d7-40f3-907f-5cfed172592a",
+   "name": "Mad Tea Party",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353369;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 10
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:12:18.964Z"
+  },
+  {
+   "id": "e27b1db8-9ec9-4f8b-9ca6-fd6377de66ee",
+   "name": "Adventureland Treehouse inspired by Walt Disney\u2019s Swiss Family Robinson",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "411936760;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:15:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T23:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:01:21.068Z"
+  },
+  {
+   "id": "e2d460e9-2bef-4613-b126-092ab7cb37e5",
+   "name": "Disneyland Railroad",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353315;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": null
+    }
+   },
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:19:16.624Z"
+  },
+  {
+   "id": "e9ef1443-c735-43b6-81c6-45e53527cf93",
+   "name": "Fire of the Rising Moons",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412107646;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T21:30:00-08:00",
+     "startTime": "2026-12-28T21:30:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.794Z"
+  },
+  {
+   "id": "eb29424b-42ed-41a2-891c-d4c9494eab12",
+   "name": "Oga's Cantina at the Disneyland Resort",
+   "entityType": "RESTAURANT",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "19268344;entityType=restaurant",
+   "status": "OPERATING",
+   "diningAvailability": [
+    {
+     "waitTime": 35,
+     "partySize": 1
+    },
+    {
+     "waitTime": 35,
+     "partySize": 2
+    },
+    {
+     "waitTime": 35,
+     "partySize": 3
+    },
+    {
+     "waitTime": 35,
+     "partySize": 4
+    },
+    {
+     "waitTime": 35,
+     "partySize": 5
+    },
+    {
+     "waitTime": 35,
+     "partySize": 6
+    },
+    {
+     "waitTime": 35,
+     "partySize": 7
+    },
+    {
+     "waitTime": 35,
+     "partySize": 8
+    },
+    {
+     "waitTime": 35,
+     "partySize": 9
+    },
+    {
+     "waitTime": 35,
+     "partySize": 10
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:29:54.988Z"
+  },
+  {
+   "id": "eeafc865-a4e0-4dc5-9cea-446108bf7d48",
+   "name": "Flag Retreat Ceremony",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "401487;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T16:15:00-08:00",
+     "startTime": "2026-12-28T16:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.719Z"
+  },
+  {
+   "id": "f4fadd1e-cefd-417d-a558-72eca52d238f",
+   "name": "Disney Holiday Dance Party",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "19402825;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T21:30:00-08:00",
+     "startTime": "2026-12-28T17:30:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.629Z"
+  },
+  {
+   "id": "f5bb0d14-7eee-4ede-9230-eb256ce3664c",
+   "name": "Main Street Cinema",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353371;entityType=Attraction",
+   "status": "OPERATING",
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T16:00:00.572Z"
+  },
+  {
+   "id": "f7904912-3f08-4563-b99e-fd59f43cc9f2",
+   "name": "King Arthur Carrousel",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353365;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 5
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 10,
+     "percentage": 8
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 0,
+     "percentage": 0
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 5,
+     "percentage": 4
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-28T20:45:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    },
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T22:53:19.819Z"
+  },
+  {
+   "id": "fa0ef252-8002-4c39-934b-46c3231d206e",
+   "name": "Shadows of Memory: A Skywalker Saga",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "412349422;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T20:25:00-08:00",
+     "startTime": "2026-12-28T20:25:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T22:15:00-08:00",
+     "startTime": "2026-12-28T22:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.873Z"
+  },
+  {
+   "id": "faaa8be9-cc1e-4535-ac20-04a535654bd0",
+   "name": "Matterhorn Bobsleds",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "353377;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 85
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 15,
+     "percentage": 12
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 40,
+     "percentage": 33
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 30,
+     "percentage": 25
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:28:16.764Z"
+  },
+  {
+   "id": "fdf0e3b1-2eeb-42b4-9516-5d43463d021e",
+   "name": "The Dapper Dans",
+   "entityType": "SHOW",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "401463;entityType=Entertainment",
+   "status": "OPERATING",
+   "showtimes": [
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T10:15:00-08:00",
+     "startTime": "2026-12-28T10:15:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T11:15:00-08:00",
+     "startTime": "2026-12-28T11:15:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T12:20:00-08:00",
+     "startTime": "2026-12-28T12:20:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T13:45:00-08:00",
+     "startTime": "2026-12-28T13:45:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T14:40:00-08:00",
+     "startTime": "2026-12-28T14:40:00-08:00"
+    },
+    {
+     "type": "Performance Time",
+     "endTime": "2026-12-28T16:15:00-08:00",
+     "startTime": "2026-12-28T16:15:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-28T08:03:03.681Z"
+  },
+  {
+   "id": "ff52cb64-c1d5-4feb-9d43-5dbd429bac81",
+   "name": "Haunted Mansion Holiday",
+   "entityType": "ATTRACTION",
+   "parkId": "7340550b-c14d-4def-80bb-acdb51d49a66",
+   "externalId": "18249927;entityType=Attraction",
+   "queue": {
+    "STANDBY": {
+     "waitTime": 50
+    },
+    "RETURN_TIME": {
+     "state": "FINISHED",
+     "returnEnd": null,
+     "returnStart": null
+    }
+   },
+   "status": "OPERATING",
+   "forecast": [
+    {
+     "time": "2026-12-28T08:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T09:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T10:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T11:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T12:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T13:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T14:00:00-08:00",
+     "waitTime": 55,
+     "percentage": 45
+    },
+    {
+     "time": "2026-12-28T15:00:00-08:00",
+     "waitTime": 50,
+     "percentage": 41
+    },
+    {
+     "time": "2026-12-28T16:00:00-08:00",
+     "waitTime": 55,
+     "percentage": 45
+    },
+    {
+     "time": "2026-12-28T17:00:00-08:00",
+     "waitTime": 60,
+     "percentage": 50
+    },
+    {
+     "time": "2026-12-28T18:00:00-08:00",
+     "waitTime": 55,
+     "percentage": 45
+    },
+    {
+     "time": "2026-12-28T19:00:00-08:00",
+     "waitTime": 60,
+     "percentage": 50
+    },
+    {
+     "time": "2026-12-28T20:00:00-08:00",
+     "waitTime": 45,
+     "percentage": 37
+    },
+    {
+     "time": "2026-12-28T21:00:00-08:00",
+     "waitTime": 25,
+     "percentage": 20
+    },
+    {
+     "time": "2026-12-28T22:00:00-08:00",
+     "waitTime": 20,
+     "percentage": 16
+    },
+    {
+     "time": "2026-12-28T23:00:00-08:00",
+     "waitTime": 35,
+     "percentage": 29
+    }
+   ],
+   "operatingHours": [
+    {
+     "type": "Operating",
+     "endTime": "2026-12-29T00:00:00-08:00",
+     "startTime": "2026-12-28T08:00:00-08:00"
+    }
+   ],
+   "lastUpdated": "2026-12-29T00:30:24.428Z"
+  }
+ ]
+}
