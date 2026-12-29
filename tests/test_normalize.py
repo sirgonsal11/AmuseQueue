@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from amusequeue.normalize import normalize_live, to_slot
+from amusequeue.normalize import normalize_live, rides_with_waits, to_slot
 
 FIXTURES = Path(__file__).parent / "fixtures"
 FETCHED_AT = datetime(2026, 12, 29, 0, 7, 42, tzinfo=UTC)
@@ -90,6 +90,16 @@ def test_edited_wait(changes, expected):
     entity(response, "Big Thunder Mountain Railroad").update(changes)
 
     assert observe(response, "Big Thunder Mountain Railroad").wait_minutes == expected
+
+
+def test_rides_that_never_have_a_wait_are_left_out():
+    pairs = [
+        ("busy", 0), ("busy", 20),
+        ("always-zero", 0), ("always-zero", 0),
+        ("always-closed", None),
+    ]
+
+    assert rides_with_waits(pairs) == {"busy"}
 
 
 def test_slot_needs_a_time_zone():

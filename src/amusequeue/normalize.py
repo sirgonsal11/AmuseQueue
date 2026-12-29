@@ -36,6 +36,16 @@ def standby_wait(entity: dict) -> int | None:
     return wait
 
 
+def rides_with_waits(pairs) -> set[str]:
+    """The rides worth forecasting, from (ride_id, wait) pairs.
+
+    A ride that never posted a wait above 0 (always closed, always 0, or a
+    walkthrough with no line) is left out. It is a rule, not a list of names,
+    so a ride that reopens comes back by itself at the next retrain.
+    """
+    return {ride_id for ride_id, wait in pairs if wait is not None and wait > 0}
+
+
 def normalize_live(response: dict, fetched_at: datetime) -> list[Observation]:
     """One observation per attraction in a live response.
 
