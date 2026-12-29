@@ -1,2 +1,87 @@
 <!doctype html>
-<title>AmuseQueue</title>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AmuseQueue</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 28rem; margin: 2rem auto; padding: 0 1rem; }
+    label { display: block; margin-top: 1rem; }
+    select, button { font-size: 1rem; padding: 0.4rem; margin-top: 0.25rem; }
+    select { width: 100%; }
+    button { margin-top: 1rem; }
+    #result { margin-top: 1.5rem; min-height: 3rem; }
+    #result.error { color: #b00020; }
+    footer { margin-top: 2rem; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <h1>AmuseQueue</h1>
+  <form id="form">
+    <label for="ride">Ride</label>
+    <select id="ride" required></select>
+    <label for="minutes">Minutes from now</label>
+    <select id="minutes">
+      <option>15</option>
+      <option>30</option>
+      <option>45</option>
+      <option>60</option>
+    </select>
+    <button type="submit">Predict wait</button>
+  </form>
+  <p id="result" role="status"></p>
+  <footer><a href="https://themeparks.wiki">Powered by ThemeParks.wiki</a></footer>
+
+  <script>
+    const form = document.getElementById("form");
+    const ride = document.getElementById("ride");
+    const minutes = document.getElementById("minutes");
+    const result = document.getElementById("result");
+
+    function show(text, isError = false) {
+      result.textContent = text;
+      result.className = isError ? "error" : "";
+    }
+
+    // Returns the data, or throws an Error with a sentence to show.
+    async function getJson(url) {
+      let response;
+      try {
+        response = await fetch(url);
+      } catch {
+        throw new Error("Could not reach the server. Is it running?");
+      }
+      const body = await response.json().catch(() => null);
+      if (!response.ok || body === null) {
+        throw new Error(body?.detail ?? "Something went wrong on the server.");
+      }
+      return body;
+    }
+
+    async function loadRides() {
+      try {
+        const rides = await getJson("/rides");
+        ride.replaceChildren(...rides.map(r => new Option(r.name, r.id)));
+      } catch (error) {
+        show(error.message, true);
+      }
+    }
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      show("Predicting...");
+      try {
+        const query = new URLSearchParams({ ride_id: ride.value, minutes_ahead: minutes.value });
+        const p = await getJson(`/predict?${query}`);
+        const asOf = new Date(p.as_of).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+        show(`In ${p.minutes_ahead} minutes: about ${Math.round(p.predicted_wait)} minutes. ` +
+             `Now: ${p.current_wait} minutes (as of ${asOf}, your time).`);
+      } catch (error) {
+        show(error.message, true);
+      }
+    });
+
+    loadRides();
+  </script>
+</body>
+</html>

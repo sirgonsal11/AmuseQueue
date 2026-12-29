@@ -1,3 +1,5 @@
+import os
+
 import boto3
 import pytest
 from moto import mock_aws
@@ -94,3 +96,10 @@ def test_make_storage(tmp_path, monkeypatch):
     )
     assert isinstance(s3, S3Storage)
     assert s3.client.meta.endpoint_url == "http://s3:5000"
+
+
+@pytest.mark.skipif(os.name == "nt", reason="Windows has no Unix file permissions")
+def test_other_users_can_read_local_files(tmp_path):
+    LocalStorage(tmp_path).put_bytes("raw/a.json", b"x")
+
+    assert (tmp_path / "raw" / "a.json").stat().st_mode & 0o777 == 0o644

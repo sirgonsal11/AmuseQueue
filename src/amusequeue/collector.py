@@ -21,6 +21,11 @@ def snapshot_key(fetched_at: datetime) -> str:
     return f"raw/live/date={fetched_at:%Y-%m-%d}/{fetched_at:%H%M%S}.json"
 
 
+def snapshot_time(key: str) -> datetime:
+    """When the snapshot saved under this key was fetched."""
+    return datetime.strptime(key, "raw/live/date=%Y-%m-%d/%H%M%S.json").replace(tzinfo=UTC)
+
+
 def collect(client, storage, park_id: str, fetched_at: datetime) -> dict:
     """Fetch once, save the untouched response and report what was saved."""
     body = client.get_live(park_id)

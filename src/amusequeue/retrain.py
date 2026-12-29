@@ -20,6 +20,7 @@ from themeparks import RetryConfig, ThemeParks
 from amusequeue import registry
 from amusequeue.backfill import COLUMNS, backfill, read_samples
 from amusequeue.baselines import HistoricalAverage, mae_by, persistence
+from amusequeue.collector import snapshot_time
 from amusequeue.config import Settings, load_settings
 from amusequeue.dataset import PARK_DAY_ENDS_HOUR, Dataset, make_dataset, park_day
 from amusequeue.normalize import normalize_live
@@ -61,10 +62,7 @@ def live_observations(storage, since: date, before: datetime) -> pd.DataFrame:
     """Observations from the collector's snapshots."""
     rows = []
     for key in recent_keys(storage, "raw/live/", since):
-        clock = key.rsplit("/", 1)[1].removesuffix(".json")
-        fetched_at = datetime.combine(
-            key_date(key), datetime.strptime(clock, "%H%M%S").time(), UTC
-        )
+        fetched_at = snapshot_time(key)
         if fetched_at < before:
             response = json.loads(storage.get_bytes(key))
             rows += normalize_live(response, fetched_at)

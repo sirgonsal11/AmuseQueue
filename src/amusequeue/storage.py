@@ -33,6 +33,9 @@ class LocalStorage:
         try:
             with os.fdopen(handle, "wb") as file:
                 file.write(data)
+            # Temporary files start out private. Let other users read this one:
+            # in Docker the collector and the app run as different users.
+            os.chmod(temp_name, 0o644)
             os.replace(temp_name, path)
         finally:
             # Only still there if something above failed.

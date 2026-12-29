@@ -1,4 +1,32 @@
 services:
+  api:
+    build: .
+    image: amusequeue
+    platform: linux/amd64
+    env_file: .env
+    environment:
+      DATA_DIR: /data  # overrides the Windows value in .env
+      OMP_NUM_THREADS: 4  # LightGBM crawls if it uses every core in Docker
+    volumes:
+      - ./data:/data
+    ports:
+      - "127.0.0.1:8000:8000"  # reachable from this computer only
+    restart: unless-stopped
+
+  # Runs only when asked: docker compose run --rm retrain
+  retrain:
+    image: amusequeue  # the same image as api
+    pull_policy: never
+    platform: linux/amd64
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+      OMP_NUM_THREADS: 4
+    volumes:
+      - ./data:/data
+    command: ["python", "-m", "amusequeue.retrain"]
+    profiles: ["manual"]  # so "docker compose up" leaves it out
+
   collector:
     build:
       context: .
@@ -25,3 +53,10 @@ services:
     depends_on:
       - collector
     restart: unless-stopped
+
+  # A pretend S3 for the rehearsal in step 19. It forgets everything on restart.
+  s3:
+    image: motoserver/moto:5.2.7
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:5000:5000"
